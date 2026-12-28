@@ -2,6 +2,9 @@
 
 # 🌙 PROJE: KAYRA | Alperen Disiplini, Fütüvvet Protokolü ve Dijital Nizam
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 > **"Kuvvetli mümin, (Allah katında) zayıf müminden daha hayırlı ve daha sevimlidir."** (Müslim, Kader, 34)
 > 
 > **"Kendi nefsine galip gelemeyen, hiçbir düşmana galip gelemez."** (Hz. Ali r.a.)
